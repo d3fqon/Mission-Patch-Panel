@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.svg" width="160" alt="Logo Mission Patch Panel"></p>
+
 <h1 align="center">Mission Patch Panel</h1>
 
 <p align="center">
@@ -7,6 +9,8 @@
 </p>
 
 <p align="center"><a href="README.md">Version française</a></p>
+
+<p align="center"><img src="docs/demo.gif" width="360" alt="Animated demo"></p>
 
 ## ✨ Features
 
@@ -18,6 +22,33 @@
 - Interface in **French, English, Spanish and German** (machine translations, to be proofread).
 - **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything.
 - Sharing by code or configuration file, personal presets, undo / redo.
+
+## 🎨 Examples
+
+Twelve badges made with the tool: different shapes, frames, colours, scenes and backgrounds. Editable SVGs are in [`docs/examples/`](docs/examples).
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="docs/examples/ops-engrenage.png" width="170" alt="Example OPS"><br><sub>OPS</sub></td>
+    <td align="center"><img src="docs/examples/terre-globe.png" width="170" alt="Example SAT"><br><sub>SAT</sub></td>
+    <td align="center"><img src="docs/examples/globe-octogone.png" width="170" alt="Example GEO"><br><sub>GEO</sub></td>
+    <td align="center"><img src="docs/examples/soc-bouclier.png" width="170" alt="Example SOC"><br><sub>SOC</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/net-hexagone.png" width="170" alt="Example NET"><br><sub>NET</sub></td>
+    <td align="center"><img src="docs/examples/dev-pentagone.png" width="170" alt="Example DEV"><br><sub>DEV</sub></td>
+    <td align="center"><img src="docs/examples/mnt-etoile.png" width="170" alt="Example MNT"><br><sub>MNT</sub></td>
+    <td align="center"><img src="docs/examples/eco-ocean.png" width="170" alt="Example ECO"><br><sub>ECO</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/lab-desert.png" width="170" alt="Example LAB"><br><sub>LAB</sub></td>
+    <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Example HR"><br><sub>HR</sub></td>
+    <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Example CLD"><br><sub>CLD</sub></td>
+    <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Example LCH"><br><sub>LCH</sub></td>
+  </tr>
+</table>
+</div>
 
 ## 🚀 Usage
 
