@@ -1,0 +1,106 @@
+<p align="center"><img src="docs/logo.svg" width="160" alt="Logotipo de Mission Patch Panel"></p>
+
+<h1 align="center">Mission Patch Panel</h1>
+
+<p align="center">
+  <b>El generador de emblemas « mission badge » para todos los equipos.</b><br>
+  Una sola página HTML autónoma, sin servidor ni cuenta: se abre, se personaliza, se exporta.<br>
+  <i>Mission patch + patch panel: el emblema de misión, y un panel de plantillas para todos los equipos.</i>
+</p>
+
+<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a></sub></p>
+
+<p align="center"><img src="docs/demo.gif" width="360" alt="Demostración animada"></p>
+
+> 🗣️ Esta página y los textos en español de la herramienta se tradujeron con ayuda de IA. El autor prueba sobre todo la versión francesa; las correcciones de hablantes nativos son bienvenidas ([abrir un issue](https://github.com/d3fqon/mission-patch-panel/issues/new)).
+
+## ✨ Funciones
+
+- **Textos** editables (sigla y nombre), con ajuste fino del tamaño y la posición para recentrar a mano.
+- **Formas**: redonda, escudo, pentágono, hexágono, octógono. En las formas no redondas, la ventana interior sigue la forma.
+- **Fondo de la zona central**: estrellado, amanecer, día, océano, montañas, ciudad de noche, desierto, red, degradado, o **su propio fondo** (SVG recomendado, o PNG / JPG / WebP).
+- **Tres escenas detalladas** (antena y satélite, Tierra ampliada con racks, globo completo), o hasta tres iconos ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o sus propias imágenes.
+- Marcos alrededor del cielo (engranaje, redondo, estrella, hexágono, ninguno), contorno amarillo opcional, paletas predefinidas o colores personalizados, sombras, texturas, estrellas doradas.
+- Interfaz en **francés, inglés, español y alemán**, elegida según el idioma del navegador (se puede cambiar en cualquier momento).
+- **Exportaciones**: SVG (capas con nombre, editable en Inkscape o Illustrator), PNG de 10 cm a 600 ppp, PNG de 1200 px, PDF de 10 cm, ZIP con todo.
+- Compartir por código o archivo de configuración, ajustes personales, deshacer / rehacer.
+
+> 🛰️ **Inspiración:** la idea era retomar un poco los códigos visuales de los emblemas de misión de la NASA y del CNES (insignia redonda, cielo estrellado, letras metálicas). Proyecto independiente, sin vínculo ni afiliación con estos organismos; sus logotipos oficiales no se usan ni se reproducen.
+
+## 🎨 Ejemplos
+
+Doce emblemas hechos con la herramienta: formas, marcos, colores, escenas y fondos diferentes. Los SVG editables están en [`docs/examples/`](docs/examples).
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="docs/examples/ops-engrenage.png" width="170" alt="Ejemplo OPS"><br><sub>OPS</sub></td>
+    <td align="center"><img src="docs/examples/terre-globe.png" width="170" alt="Ejemplo SAT"><br><sub>SAT</sub></td>
+    <td align="center"><img src="docs/examples/globe-octogone.png" width="170" alt="Ejemplo GEO"><br><sub>GEO</sub></td>
+    <td align="center"><img src="docs/examples/soc-bouclier.png" width="170" alt="Ejemplo SOC"><br><sub>SOC</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/net-hexagone.png" width="170" alt="Ejemplo NET"><br><sub>NET</sub></td>
+    <td align="center"><img src="docs/examples/dev-pentagone.png" width="170" alt="Ejemplo DEV"><br><sub>DEV</sub></td>
+    <td align="center"><img src="docs/examples/mnt-etoile.png" width="170" alt="Ejemplo MNT"><br><sub>MNT</sub></td>
+    <td align="center"><img src="docs/examples/eco-ocean.png" width="170" alt="Ejemplo ECO"><br><sub>ECO</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/lab-desert.png" width="170" alt="Ejemplo LAB"><br><sub>LAB</sub></td>
+    <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Ejemplo HR"><br><sub>HR</sub></td>
+    <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Ejemplo CLD"><br><sub>CLD</sub></td>
+    <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Ejemplo LCH"><br><sub>LCH</sub></td>
+  </tr>
+</table>
+</div>
+
+## 🚀 Uso
+
+Abrir `index.html` en un navegador reciente. Sin instalación ni red: las tipografías están incrustadas y los ajustes se quedan en su navegador.
+
+> Herramienta entregada tal cual, sin garantía: no todas las funciones se han validado a mano y pueden quedar comportamientos imprevistos.
+
+## 🐞 ¿Un error, una idea, una pregunta?
+
+Los comentarios son valiosos: abra un [issue](https://github.com/d3fqon/mission-patch-panel/issues/new). Una ⭐ en el repositorio siempre se agradece.
+
+## ☕ Apoyar el proyecto
+
+Mission Patch Panel es gratuito y lo seguirá siendo. Detrás de cada emblema hay horas de pruebas, píxeles movidos a la décima de milímetro y cafés (con moderación). Si la herramienta le sirvió a su equipo, un pequeño gesto ayuda a mantenerla viva.
+
+<p align="center">
+  <a href="https://github.com/sponsors/d3fqon"><b>💖 GitHub Sponsors</b></a> ·
+  <a href="https://buymeacoffee.com/defqon"><b>☕ Buy Me a Coffee</b></a> ·
+  <a href="https://www.paypal.com/donate/?hosted_button_id=C5ERRN9JH3QXN"><b>💳 PayPal</b></a>
+</p>
+
+<div align="center">
+<table>
+  <tr><th>Bitcoin</th><th>Ethereum</th><th>Litecoin</th></tr>
+  <tr>
+    <td><img src="docs/qr-bitcoin.svg" alt="Bitcoin código QR" width="150"></td>
+    <td><img src="docs/qr-ethereum.svg" alt="Ethereum código QR" width="150"></td>
+    <td><img src="docs/qr-litecoin.svg" alt="Litecoin código QR" width="150"></td>
+  </tr>
+</table>
+</div>
+
+- **Bitcoin**: `bc1qx6p8rsvcfa3hp4z0y6qw6vfalyfz0lladenwvw`
+- **Ethereum**: `0x557c946aD0995565939f95C7087Ef885205F30a3`
+- **Litecoin**: `ltc1qgrkteme9v48c9fsgcrpqnhpcss94pfz4nr34te`
+
+¿Sin monedas en el bolsillo? Una ⭐ en el repositorio, un error señalado o una palabra a un colega ayudan igual.
+
+## 🛂 Control de exportaciones y cifrado
+
+Mission Patch Panel se publica como código abierto, de libre acceso para el público. La herramienta funciona **enteramente en el navegador**, no envía ningún dato, **no contiene criptografía** y no usa cifrado: dibuja imágenes vectoriales y las exporta. Según el conocimiento del autor, entra por tanto en las exenciones previstas para el software de acceso público, en Europa como en Estados Unidos ([detalles en NOTICE](NOTICE)). No se ha solicitado ninguna clasificación oficial.
+
+El campo « Mención de control de exportaciones » de la herramienta es un simple **texto libre**, añadido a los metadatos de los archivos exportados: cada usuario lo rellena bajo su responsabilidad y sigue siendo el único responsable de respetar las leyes de su país, las normas internas de su organización, las sanciones y los embargos para los logotipos que difunde. Esta mención es informativa y no constituye asesoramiento jurídico.
+
+## 📜 Licencia
+
+- La herramienta: **GNU GPL v3** ([LICENSE](LICENSE)), con [condiciones adicionales](NOTICE): un fork conserva la mención del autor, muestra « Basado en Mission Patch Panel, creado por d3fqon » con el enlace del proyecto, se indica como versión modificada y adopta otro nombre.
+- **Sus logotipos e imágenes** creados con la herramienta le pertenecen: la GPL no se aplica a sus creaciones, incluidas las profesionales.
+- Tipografías: Michroma y Aldrich, SIL OFL 1.1. Iconos: Phosphor Icons (MIT) y Material Symbols (Apache-2.0). Cada una conserva su propia licencia.
+
+© 2026 d3fqon, creador de Mission Patch Panel.
