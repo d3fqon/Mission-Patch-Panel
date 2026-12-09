@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.svg" width="160" alt="Logo Mission Patch Panel"></p>
+
 <h1 align="center">Mission Patch Panel</h1>
 
 <p align="center">
@@ -7,6 +9,8 @@
 </p>
 
 <p align="center"><a href="README.en.md">English version</a></p>
+
+<p align="center"><img src="docs/demo.gif" width="360" alt="Démonstration animée"></p>
 
 ## ✨ Fonctionnalités
 
@@ -18,6 +22,33 @@
 - Interface en **français, anglais, espagnol et allemand** (traductions automatiques, à relire).
 - **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
 - Partage par code ou fichier de configuration, préréglages personnels, annuler / rétablir.
+
+## 🎨 Exemples
+
+Douze écussons faits avec l'outil : formes, cadres, couleurs, scènes et fonds différents. Les SVG éditables sont dans [`docs/examples/`](docs/examples).
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="docs/examples/ops-engrenage.png" width="170" alt="Exemple OPS"><br><sub>OPS</sub></td>
+    <td align="center"><img src="docs/examples/terre-globe.png" width="170" alt="Exemple SAT"><br><sub>SAT</sub></td>
+    <td align="center"><img src="docs/examples/globe-octogone.png" width="170" alt="Exemple GEO"><br><sub>GEO</sub></td>
+    <td align="center"><img src="docs/examples/soc-bouclier.png" width="170" alt="Exemple SOC"><br><sub>SOC</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/net-hexagone.png" width="170" alt="Exemple NET"><br><sub>NET</sub></td>
+    <td align="center"><img src="docs/examples/dev-pentagone.png" width="170" alt="Exemple DEV"><br><sub>DEV</sub></td>
+    <td align="center"><img src="docs/examples/mnt-etoile.png" width="170" alt="Exemple MNT"><br><sub>MNT</sub></td>
+    <td align="center"><img src="docs/examples/eco-ocean.png" width="170" alt="Exemple ECO"><br><sub>ECO</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/lab-desert.png" width="170" alt="Exemple LAB"><br><sub>LAB</sub></td>
+    <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Exemple HR"><br><sub>HR</sub></td>
+    <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Exemple CLD"><br><sub>CLD</sub></td>
+    <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Exemple LCH"><br><sub>LCH</sub></td>
+  </tr>
+</table>
+</div>
 
 ## 🚀 Utilisation
 
