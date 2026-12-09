@@ -21,7 +21,7 @@
 - **Textos** editables (sigla y nombre), con ajuste fino del tamaño y la posición para recentrar a mano.
 - **Formas**: redonda, escudo, pentágono, hexágono, octógono. En las formas no redondas, la ventana interior sigue la forma.
 - **Fondo de la zona central**: estrellado, amanecer, día, océano, montañas, ciudad de noche, desierto, red, degradado, o **su propio fondo** (SVG recomendado, o PNG / JPG / WebP).
-- **Tres escenas detalladas** (antena y satélite, Tierra ampliada con racks, globo completo), o hasta tres iconos ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o sus propias imágenes.
+- **Tres escenas detalladas** (antena y satélite, Tierra ampliada con racks, globo completo), o hasta tres iconos entre casi 400, para todos los oficios: espacio, informática, industria, pero también comercio, finanzas, salud, educación, restauración, transporte, naturaleza, deporte, oficina ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o sus propias imágenes.
 - Marcos alrededor del cielo (engranaje, redondo, estrella, hexágono, ninguno), contorno amarillo opcional, paletas predefinidas o colores personalizados, sombras, texturas, estrellas doradas.
 - Interfaz en **francés, inglés, español, alemán, italiano y portugués (Brasil)**, elegida según el idioma del navegador (se puede cambiar en cualquier momento).
 - **Exportaciones**: SVG (capas con nombre, editable en Inkscape o Illustrator), PNG de 10 cm a 600 ppp, PNG de 1200 px, PDF de 10 cm, ZIP con todo.
@@ -31,7 +31,7 @@
 
 ## 🎨 Ejemplos
 
-Doce emblemas hechos con la herramienta: formas, marcos, colores, escenas y fondos diferentes. Los SVG editables están en [`docs/examples/`](docs/examples).
+Veinte emblemas hechos con la herramienta, para equipos del espacio y de informática, pero también comercio, finanzas, salud, formación, cocina, logística, granjas y clubes deportivos: formas, marcos, colores, escenas y fondos diferentes. Los SVG editables están en [`docs/examples/`](docs/examples).
 
 <div align="center">
 <table>
@@ -52,6 +52,18 @@ Doce emblemas hechos con la herramienta: formas, marcos, colores, escenas y fond
     <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Ejemplo HR"><br><sub>HR</sub></td>
     <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Ejemplo CLD"><br><sub>CLD</sub></td>
     <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Ejemplo LCH"><br><sub>LCH</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/sales-ville.png" width="170" alt="Ejemplo SALES"><br><sub>SALES</sub></td>
+    <td align="center"><img src="docs/examples/fin-hexagone.png" width="170" alt="Ejemplo FIN"><br><sub>FIN</sub></td>
+    <td align="center"><img src="docs/examples/care-jour.png" width="170" alt="Ejemplo CARE"><br><sub>CARE</sub></td>
+    <td align="center"><img src="docs/examples/edu-bouclier.png" width="170" alt="Ejemplo EDU"><br><sub>EDU</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/chef-etoile.png" width="170" alt="Ejemplo CHEF"><br><sub>CHEF</sub></td>
+    <td align="center"><img src="docs/examples/log-pentagone.png" width="170" alt="Ejemplo LOG"><br><sub>LOG</sub></td>
+    <td align="center"><img src="docs/examples/agri-montagnes.png" width="170" alt="Ejemplo AGRI"><br><sub>AGRI</sub></td>
+    <td align="center"><img src="docs/examples/club-octogone.png" width="170" alt="Ejemplo CLUB"><br><sub>CLUB</sub></td>
   </tr>
 </table>
 </div>

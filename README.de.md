@@ -21,7 +21,7 @@
 - Bearbeitbare **Texte** (Kürzel und Name), mit Feineinstellung von Größe und Position, um von Hand nachzuzentrieren.
 - **Formen**: rund, Wappen, Fünfeck, Sechseck, Achteck. Bei nicht runden Formen folgt das innere Fenster der Form.
 - **Hintergrund des Mittelfelds**: Sternenhimmel, Morgendämmerung, Tag, Ozean, Berge, Stadt bei Nacht, Wüste, Netzwerk, Verlauf oder **ein eigener Hintergrund** (SVG empfohlen, oder PNG / JPG / WebP).
-- **Drei detaillierte Szenen** (Antenne und Satellit, vergrößerte Erde mit Racks, ganzer Globus) oder bis zu drei Symbole ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) oder eigene Bilder.
+- **Drei detaillierte Szenen** (Antenne und Satellit, vergrößerte Erde mit Racks, ganzer Globus) oder bis zu drei Symbole aus fast 400, für alle Berufe: Raumfahrt, IT, Industrie, aber auch Handel, Finanzen, Gesundheit, Bildung, Gastronomie, Transport, Natur, Sport, Büro ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) oder eigene Bilder.
 - Rahmen um den Himmel (Zahnrad, rund, Stern, Sechseck, keiner), optionaler gelber Rand, vordefinierte Paletten oder eigene Farben, Schatten, Texturen, goldene Sterne.
 - Oberfläche auf **Französisch, Englisch, Spanisch, Deutsch, Italienisch und brasilianischem Portugiesisch**, je nach Sprache des Browsers (jederzeit umschaltbar).
 - **Exporte**: SVG (benannte Ebenen, in Inkscape oder Illustrator bearbeitbar), PNG 10 cm mit 600 dpi, PNG 1200 px, PDF 10 cm, ZIP mit allem.
@@ -31,7 +31,7 @@
 
 ## 🎨 Beispiele
 
-Zwölf mit dem Tool erstellte Abzeichen: verschiedene Formen, Rahmen, Farben, Szenen und Hintergründe. Die bearbeitbaren SVG-Dateien liegen in [`docs/examples/`](docs/examples).
+Zwanzig mit dem Tool erstellte Abzeichen, für Raumfahrt- und IT-Teams, aber auch Handel, Finanzen, Gesundheit, Ausbildung, Küche, Logistik, Landwirtschaft und Sportvereine: verschiedene Formen, Rahmen, Farben, Szenen und Hintergründe. Die bearbeitbaren SVG-Dateien liegen in [`docs/examples/`](docs/examples).
 
 <div align="center">
 <table>
@@ -52,6 +52,18 @@ Zwölf mit dem Tool erstellte Abzeichen: verschiedene Formen, Rahmen, Farben, Sz
     <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Beispiel HR"><br><sub>HR</sub></td>
     <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Beispiel CLD"><br><sub>CLD</sub></td>
     <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Beispiel LCH"><br><sub>LCH</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/sales-ville.png" width="170" alt="Beispiel SALES"><br><sub>SALES</sub></td>
+    <td align="center"><img src="docs/examples/fin-hexagone.png" width="170" alt="Beispiel FIN"><br><sub>FIN</sub></td>
+    <td align="center"><img src="docs/examples/care-jour.png" width="170" alt="Beispiel CARE"><br><sub>CARE</sub></td>
+    <td align="center"><img src="docs/examples/edu-bouclier.png" width="170" alt="Beispiel EDU"><br><sub>EDU</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/chef-etoile.png" width="170" alt="Beispiel CHEF"><br><sub>CHEF</sub></td>
+    <td align="center"><img src="docs/examples/log-pentagone.png" width="170" alt="Beispiel LOG"><br><sub>LOG</sub></td>
+    <td align="center"><img src="docs/examples/agri-montagnes.png" width="170" alt="Beispiel AGRI"><br><sub>AGRI</sub></td>
+    <td align="center"><img src="docs/examples/club-octogone.png" width="170" alt="Beispiel CLUB"><br><sub>CLUB</sub></td>
   </tr>
 </table>
 </div>

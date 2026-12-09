@@ -19,7 +19,7 @@
 - **Textes** modifiables (sigle et nom), avec réglage fin de la taille et de la position pour recentrer à la main.
 - **Formes** : rond, bouclier, pentagone, hexagone, octogone. Dans les formes non rondes, la fenêtre intérieure épouse la forme.
 - **Fond de la zone centrale** au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé) ou **votre propre fond** (SVG recommandé, ou PNG / JPG / WebP).
-- **Trois scènes détaillées** (antenne et satellite, terre zoomée avec baies, globe complet), ou jusqu'à trois icônes ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou vos propres images.
+- **Trois scènes détaillées** (antenne et satellite, terre zoomée avec baies, globe complet), ou jusqu'à trois icônes parmi près de 400, pour tous les métiers : spatial, informatique, industrie, mais aussi commerce, finance, santé, éducation, restauration, transport, nature, sport, bureau ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou vos propres images.
 - Cadres autour du ciel (engrenage, rond, étoile, hexagone, aucun), contour jaune optionnel, palettes prédéfinies ou couleurs personnalisées, ombres, textures, étoiles dorées.
 - Interface en **français, anglais, espagnol, allemand, italien et portugais du Brésil**, choisie selon la langue du navigateur (traductions automatiques, à relire).
 - **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
@@ -29,7 +29,7 @@
 
 ## 🎨 Exemples
 
-Douze écussons faits avec l'outil : formes, cadres, couleurs, scènes et fonds différents. Les SVG éditables sont dans [`docs/examples/`](docs/examples).
+Vingt écussons faits avec l'outil, pour des équipes spatiales et informatiques mais aussi un commerce, la finance, la santé, la formation, une cuisine, la logistique, une ferme ou un club de sport : formes, cadres, couleurs, scènes et fonds différents. Les SVG éditables sont dans [`docs/examples/`](docs/examples).
 
 <div align="center">
 <table>
@@ -50,6 +50,18 @@ Douze écussons faits avec l'outil : formes, cadres, couleurs, scènes et fonds 
     <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Exemple HR"><br><sub>HR</sub></td>
     <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Exemple CLD"><br><sub>CLD</sub></td>
     <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Exemple LCH"><br><sub>LCH</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/sales-ville.png" width="170" alt="Exemple SALES"><br><sub>SALES</sub></td>
+    <td align="center"><img src="docs/examples/fin-hexagone.png" width="170" alt="Exemple FIN"><br><sub>FIN</sub></td>
+    <td align="center"><img src="docs/examples/care-jour.png" width="170" alt="Exemple CARE"><br><sub>CARE</sub></td>
+    <td align="center"><img src="docs/examples/edu-bouclier.png" width="170" alt="Exemple EDU"><br><sub>EDU</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/chef-etoile.png" width="170" alt="Exemple CHEF"><br><sub>CHEF</sub></td>
+    <td align="center"><img src="docs/examples/log-pentagone.png" width="170" alt="Exemple LOG"><br><sub>LOG</sub></td>
+    <td align="center"><img src="docs/examples/agri-montagnes.png" width="170" alt="Exemple AGRI"><br><sub>AGRI</sub></td>
+    <td align="center"><img src="docs/examples/club-octogone.png" width="170" alt="Exemple CLUB"><br><sub>CLUB</sub></td>
   </tr>
 </table>
 </div>

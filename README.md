@@ -19,7 +19,7 @@
 - Editable **texts** (acronym and name), with fine size and position tweaks to re-centre by hand.
 - **Shapes**: round, shield, pentagon, hexagon, octagon. In non-round shapes the inner window follows the shape.
 - **Background of the central area**: starry, dawn, daytime, ocean, mountains, night city, desert, network, gradient, or **your own background** (SVG recommended, or PNG / JPG / WebP).
-- **Three detailed scenes** (dish and satellite, zoomed Earth with racks, full globe), or up to three icons ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) or your own images.
+- **Three detailed scenes** (dish and satellite, zoomed Earth with racks, full globe), or up to three icons among nearly 400, for every trade: space, IT, industry, but also retail, finance, health, education, food, transport, nature, sport, office ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) or your own images.
 - Frames around the sky (gear, round, star, hexagon, none), optional yellow outline, preset palettes or custom colours, shadows, textures, golden stars.
 - Interface in **French, English, Spanish, German, Italian and Brazilian Portuguese**, picked from the browser's language (switchable at any time).
 - **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything.
@@ -29,7 +29,7 @@
 
 ## 🎨 Examples
 
-Twelve badges made with the tool: different shapes, frames, colours, scenes and backgrounds. Editable SVGs are in [`docs/examples/`](docs/examples).
+Twenty badges made with the tool, for space and IT teams but also shops, finance, healthcare, training, kitchens, logistics, farms and sports clubs: different shapes, frames, colours, scenes and backgrounds. Editable SVGs are in [`docs/examples/`](docs/examples).
 
 <div align="center">
 <table>
@@ -50,6 +50,18 @@ Twelve badges made with the tool: different shapes, frames, colours, scenes and 
     <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Example HR"><br><sub>HR</sub></td>
     <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Example CLD"><br><sub>CLD</sub></td>
     <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Example LCH"><br><sub>LCH</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/sales-ville.png" width="170" alt="Example SALES"><br><sub>SALES</sub></td>
+    <td align="center"><img src="docs/examples/fin-hexagone.png" width="170" alt="Example FIN"><br><sub>FIN</sub></td>
+    <td align="center"><img src="docs/examples/care-jour.png" width="170" alt="Example CARE"><br><sub>CARE</sub></td>
+    <td align="center"><img src="docs/examples/edu-bouclier.png" width="170" alt="Example EDU"><br><sub>EDU</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/chef-etoile.png" width="170" alt="Example CHEF"><br><sub>CHEF</sub></td>
+    <td align="center"><img src="docs/examples/log-pentagone.png" width="170" alt="Example LOG"><br><sub>LOG</sub></td>
+    <td align="center"><img src="docs/examples/agri-montagnes.png" width="170" alt="Example AGRI"><br><sub>AGRI</sub></td>
+    <td align="center"><img src="docs/examples/club-octogone.png" width="170" alt="Example CLUB"><br><sub>CLUB</sub></td>
   </tr>
 </table>
 </div>
