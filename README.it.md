@@ -21,7 +21,7 @@
 - **Testi** modificabili (sigla e nome), con regolazione fine di dimensione e posizione per ricentrare a mano.
 - **Forme**: rotonda, scudo, pentagono, esagono, ottagono. Nelle forme non rotonde, la finestra interna segue la forma.
 - **Sfondo della zona centrale**: stellato, alba, giorno, oceano, montagne, città di notte, deserto, rete, sfumatura, oppure **il vostro sfondo** (SVG consigliato, o PNG / JPG / WebP).
-- **Tre scene dettagliate** (parabola e satellite, Terra ingrandita con rack, globo intero), oppure fino a tre icone ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o le vostre immagini.
+- **Tre scene dettagliate** (parabola e satellite, Terra ingrandita con rack, globo intero), oppure fino a tre icone tra quasi 400, per tutti i mestieri: spazio, informatica, industria, ma anche commercio, finanza, salute, istruzione, ristorazione, trasporti, natura, sport, ufficio ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o le vostre immagini.
 - Cornici intorno al cielo (ingranaggio, rotonda, stella, esagono, nessuna), contorno giallo facoltativo, tavolozze predefinite o colori personalizzati, ombre, texture, stelle dorate.
 - Interfaccia in **francese, inglese, spagnolo, tedesco, italiano e portoghese (Brasile)**, scelta secondo la lingua del browser (si può cambiare in qualsiasi momento).
 - **Esportazioni**: SVG (livelli con nome, modificabile in Inkscape o Illustrator), PNG da 10 cm a 600 dpi, PNG da 1200 px, PDF da 10 cm, ZIP con tutto.
@@ -31,7 +31,7 @@
 
 ## 🎨 Esempi
 
-Dodici stemmi creati con lo strumento: forme, cornici, colori, scene e sfondi diversi. Gli SVG modificabili sono in [`docs/examples/`](docs/examples).
+Venti stemmi creati con lo strumento, per squadre spaziali e informatiche ma anche commercio, finanza, sanità, formazione, cucina, logistica, agricoltura e club sportivi: forme, cornici, colori, scene e sfondi diversi. Gli SVG modificabili sono in [`docs/examples/`](docs/examples).
 
 <div align="center">
 <table>
@@ -52,6 +52,18 @@ Dodici stemmi creati con lo strumento: forme, cornici, colori, scene e sfondi di
     <td align="center"><img src="docs/examples/hr-jour.png" width="170" alt="Esempio HR"><br><sub>HR</sub></td>
     <td align="center"><img src="docs/examples/cloud-rond.png" width="170" alt="Esempio CLD"><br><sub>CLD</sub></td>
     <td align="center"><img src="docs/examples/lancement.png" width="170" alt="Esempio LCH"><br><sub>LCH</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/sales-ville.png" width="170" alt="Esempio SALES"><br><sub>SALES</sub></td>
+    <td align="center"><img src="docs/examples/fin-hexagone.png" width="170" alt="Esempio FIN"><br><sub>FIN</sub></td>
+    <td align="center"><img src="docs/examples/care-jour.png" width="170" alt="Esempio CARE"><br><sub>CARE</sub></td>
+    <td align="center"><img src="docs/examples/edu-bouclier.png" width="170" alt="Esempio EDU"><br><sub>EDU</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/examples/chef-etoile.png" width="170" alt="Esempio CHEF"><br><sub>CHEF</sub></td>
+    <td align="center"><img src="docs/examples/log-pentagone.png" width="170" alt="Esempio LOG"><br><sub>LOG</sub></td>
+    <td align="center"><img src="docs/examples/agri-montagnes.png" width="170" alt="Esempio AGRI"><br><sub>AGRI</sub></td>
+    <td align="center"><img src="docs/examples/club-octogone.png" width="170" alt="Esempio CLUB"><br><sub>CLUB</sub></td>
   </tr>
 </table>
 </div>
