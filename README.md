@@ -23,6 +23,8 @@
 - **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
 - Partage par code ou fichier de configuration, préréglages personnels, annuler / rétablir.
 
+> 🛰️ **Inspiration :** l'idée était de reprendre un peu les codes visuels des écussons de mission de la NASA et du CNES (insigne rond, ciel étoilé, lettrage métallique). Projet indépendant, sans lien ni affiliation avec ces organismes, dont les logos officiels ne sont ni utilisés ni reproduits.
+
 ## 🎨 Exemples
 
 Douze écussons faits avec l'outil : formes, cadres, couleurs, scènes et fonds différents. Les SVG éditables sont dans [`docs/examples/`](docs/examples).
