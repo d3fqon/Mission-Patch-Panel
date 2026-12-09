@@ -8,7 +8,7 @@
   <i>Mission patch + patch panel: a mission patch, and a panel of templates for every team.</i>
 </p>
 
-<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a></sub></p>
+<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a> · <a href="README.it.md">🇮🇹 Italiano</a> · <a href="README.pt-BR.md">🇧🇷 Português</a></sub></p>
 
 <p align="center"><img src="docs/demo.gif" width="360" alt="Animated demo"></p>
 
@@ -19,7 +19,7 @@
 - **Background of the central area**: starry, dawn, daytime, ocean, mountains, night city, desert, network, gradient, or **your own background** (SVG recommended, or PNG / JPG / WebP).
 - **Three detailed scenes** (dish and satellite, zoomed Earth with racks, full globe), or up to three icons ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) or your own images.
 - Frames around the sky (gear, round, star, hexagon, none), optional yellow outline, preset palettes or custom colours, shadows, textures, golden stars.
-- Interface in **French, English, Spanish and German**, picked from the browser's language (switchable at any time).
+- Interface in **French, English, Spanish, German, Italian and Brazilian Portuguese**, picked from the browser's language (switchable at any time).
 - **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything.
 - Sharing by code or configuration file, personal presets, undo / redo.
 
@@ -52,7 +52,7 @@ Twelve badges made with the tool: different shapes, frames, colours, scenes and 
 </table>
 </div>
 
-> 🗣️ **A word on languages.** The author speaks French and mainly tests the French version. The English, Spanish and German texts, in the tool and on this page, were **translated with the help of AI**: some wording may sound odd. Corrections from native speakers are welcome in an [issue](https://github.com/d3fqon/mission-patch-panel/issues/new).
+> 🗣️ **A word on languages.** The author speaks French and mainly tests the French version. The other languages, in the tool and on this page, were **translated with the help of AI**: some wording may sound odd. Corrections from native speakers are welcome in an [issue](https://github.com/d3fqon/mission-patch-panel/issues/new).
 
 ## 🚀 Usage
 

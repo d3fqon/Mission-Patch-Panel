@@ -8,7 +8,7 @@
   <i>Mission patch + patch panel : le patch de mission, et un panel de modèles pour toutes les équipes.</i>
 </p>
 
-<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a></sub></p>
+<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a> · <a href="README.it.md">🇮🇹 Italiano</a> · <a href="README.pt-BR.md">🇧🇷 Português</a></sub></p>
 
 <p align="center"><img src="docs/demo.gif" width="360" alt="Démonstration animée"></p>
 
@@ -19,7 +19,7 @@
 - **Fond de la zone centrale** au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé) ou **votre propre fond** (SVG recommandé, ou PNG / JPG / WebP).
 - **Trois scènes détaillées** (antenne et satellite, terre zoomée avec baies, globe complet), ou jusqu'à trois icônes ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou vos propres images.
 - Cadres autour du ciel (engrenage, rond, étoile, hexagone, aucun), contour jaune optionnel, palettes prédéfinies ou couleurs personnalisées, ombres, textures, étoiles dorées.
-- Interface en **français, anglais, espagnol et allemand** (traductions automatiques, à relire).
+- Interface en **français, anglais, espagnol, allemand, italien et portugais du Brésil**, choisie selon la langue du navigateur (traductions automatiques, à relire).
 - **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
 - Partage par code ou fichier de configuration, préréglages personnels, annuler / rétablir.
 
