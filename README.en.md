@@ -23,6 +23,8 @@
 - **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything.
 - Sharing by code or configuration file, personal presets, undo / redo.
 
+> 🛰️ **Inspiration:** the idea was to borrow a little of the visual codes of NASA and CNES mission patches (round insignia, starry sky, metallic lettering). Independent project, not affiliated with these organisations, and their official logos are neither used nor reproduced.
+
 ## 🎨 Examples
 
 Twelve badges made with the tool: different shapes, frames, colours, scenes and backgrounds. Editable SVGs are in [`docs/examples/`](docs/examples).
