@@ -8,7 +8,7 @@
   <i>Mission patch + patch panel: das Missionsabzeichen und ein Panel von Vorlagen für jedes Team.</i>
 </p>
 
-<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a></sub></p>
+<p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a> · <a href="README.it.md">🇮🇹 Italiano</a> · <a href="README.pt-BR.md">🇧🇷 Português</a></sub></p>
 
 <p align="center"><img src="docs/demo.gif" width="360" alt="Animierte Vorführung"></p>
 
@@ -21,7 +21,7 @@
 - **Hintergrund des Mittelfelds**: Sternenhimmel, Morgendämmerung, Tag, Ozean, Berge, Stadt bei Nacht, Wüste, Netzwerk, Verlauf oder **ein eigener Hintergrund** (SVG empfohlen, oder PNG / JPG / WebP).
 - **Drei detaillierte Szenen** (Antenne und Satellit, vergrößerte Erde mit Racks, ganzer Globus) oder bis zu drei Symbole ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) oder eigene Bilder.
 - Rahmen um den Himmel (Zahnrad, rund, Stern, Sechseck, keiner), optionaler gelber Rand, vordefinierte Paletten oder eigene Farben, Schatten, Texturen, goldene Sterne.
-- Oberfläche auf **Französisch, Englisch, Spanisch und Deutsch**, je nach Sprache des Browsers (jederzeit umschaltbar).
+- Oberfläche auf **Französisch, Englisch, Spanisch, Deutsch, Italienisch und brasilianischem Portugiesisch**, je nach Sprache des Browsers (jederzeit umschaltbar).
 - **Exporte**: SVG (benannte Ebenen, in Inkscape oder Illustrator bearbeitbar), PNG 10 cm mit 600 dpi, PNG 1200 px, PDF 10 cm, ZIP mit allem.
 - Teilen per Code oder Konfigurationsdatei, eigene Voreinstellungen, Rückgängig / Wiederholen.
 
