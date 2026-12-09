@@ -1,33 +1,73 @@
-# Mission Patch Panel
+<h1 align="center">Mission Patch Panel</h1>
 
-**Mission Patch Panel** : un panel de modèles d'écussons, des patchs de mission pour toutes les équipes. Générateur de logos de type « mission badge » (écusson), en **une seule page HTML autonome** : aucun serveur, aucune dépendance réseau, tout fonctionne hors ligne en ouvrant `index.html` dans un navigateur.
+<p align="center">
+  <b>Le générateur d'écussons « mission badge » pour toutes les équipes.</b><br>
+  Une seule page HTML autonome, sans serveur ni compte : on l'ouvre, on personnalise, on exporte.<br>
+  <i>Mission patch + patch panel : le patch de mission, et un panel de modèles pour toutes les équipes.</i>
+</p>
 
-## Fonctionnalités
+<p align="center"><a href="README.en.md">English version</a></p>
 
-- Textes modifiables (sigle et nom), avec réglage fin de la taille et de la position pour recentrer à la main.
-- Formes : rond, bouclier, pentagone, hexagone, octogone. Pour les formes non rondes, la fenêtre intérieure épouse la forme.
-- Cadre autour du ciel (engrenage, rond, étoile, hexagone, aucun) et contour jaune optionnel.
-- Trois scènes détaillées : antenne et satellite, terre zoomée avec baies, globe complet. Ou jusqu'à trois icônes (Phosphor, Material Symbols) ou vos propres images (SVG de préférence).
-- Fond de la zone centrale au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé) ou votre propre fond (SVG recommandé, ou PNG / JPG / WebP).
-- Palettes prédéfinies ou couleurs personnalisées ; ombres, textures, étoiles dorées en option.
-- Interface en français, anglais, espagnol et allemand (traductions automatiques, à relire).
-- Exports : SVG (calques nommés, éditable sous Inkscape / Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
+## ✨ Fonctionnalités
+
+- **Textes** modifiables (sigle et nom), avec réglage fin de la taille et de la position pour recentrer à la main.
+- **Formes** : rond, bouclier, pentagone, hexagone, octogone. Dans les formes non rondes, la fenêtre intérieure épouse la forme.
+- **Fond de la zone centrale** au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé) ou **votre propre fond** (SVG recommandé, ou PNG / JPG / WebP).
+- **Trois scènes détaillées** (antenne et satellite, terre zoomée avec baies, globe complet), ou jusqu'à trois icônes ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou vos propres images.
+- Cadres autour du ciel (engrenage, rond, étoile, hexagone, aucun), contour jaune optionnel, palettes prédéfinies ou couleurs personnalisées, ombres, textures, étoiles dorées.
+- Interface en **français, anglais, espagnol et allemand** (traductions automatiques, à relire).
+- **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
 - Partage par code ou fichier de configuration, préréglages personnels, annuler / rétablir.
 
-## Utilisation
+## 🚀 Utilisation
 
-Ouvrir `index.html` dans un navigateur récent. Les réglages sont conservés localement dans le navigateur.
+Ouvrir `index.html` dans un navigateur récent. Aucune installation, aucun réseau : les polices sont intégrées et les réglages restent dans votre navigateur.
 
-## Polices
+> Outil fourni en l'état, sans garantie : toutes les fonctionnalités n'ont pas été validées à la main, des comportements imprévus restent possibles.
 
-Michroma et Aldrich (licence SIL Open Font License), intégrées à la page.
+## 🐞 Un bug, une idée, une question ?
 
-## Icônes
+Les retours sont précieux : ouvrez une [issue](https://github.com/d3fqon/mission-patch-panel/issues/new). Une ⭐ sur le dépôt fait toujours plaisir.
 
-[Phosphor Icons](https://phosphoricons.com) (MIT) et [Material Symbols](https://fonts.google.com/icons) (Apache 2.0).
+## ☕ Soutenir le projet
 
-## Statut
+Mission Patch Panel est gratuit et le restera. Derrière chaque écusson, il y a des heures d'essais, de pixels déplacés au dixième de millimètre et de cafés (avec modération). Si l'outil a servi à votre équipe, un petit geste aide à le faire vivre.
 
-Outil fourni en l'état, sans garantie ; toutes les fonctionnalités n'ont pas été validées à la main, des comportements imprévus restent possibles.
+> 🧵 Un patch qui se décolle, un bug plus petit qu'une pièce de 2 € ? C'est justement avec une pièce de 2 € qu'on le recoud, même une fois par mois.
 
-© 2026 Auteur, tous droits réservés sur l'outil.
+<p align="center">
+  <a href="https://github.com/sponsors/d3fqon"><b>💖 GitHub Sponsors</b></a> ·
+  <a href="https://buymeacoffee.com/defqon"><b>☕ Buy Me a Coffee</b></a> ·
+  <a href="https://www.paypal.com/donate/?hosted_button_id=C5ERRN9JH3QXN"><b>💳 PayPal</b></a>
+</p>
+
+<div align="center">
+<table>
+  <tr><th>Bitcoin</th><th>Ethereum</th><th>Litecoin</th></tr>
+  <tr>
+    <td><img src="docs/qr-bitcoin.svg" alt="QR code Bitcoin" width="150"></td>
+    <td><img src="docs/qr-ethereum.svg" alt="QR code Ethereum" width="150"></td>
+    <td><img src="docs/qr-litecoin.svg" alt="QR code Litecoin" width="150"></td>
+  </tr>
+</table>
+</div>
+
+- **Bitcoin** : `bc1qx6p8rsvcfa3hp4z0y6qw6vfalyfz0lladenwvw`
+- **Ethereum** : `0x557c946aD0995565939f95C7087Ef885205F30a3`
+- **Litecoin** : `ltc1qgrkteme9v48c9fsgcrpqnhpcss94pfz4nr34te`
+
+Pas de monnaie sonnante ? Une ⭐ sur le dépôt, un bug signalé ou un mot à un collègue aident tout autant.
+
+## 🛂 Contrôle des exportations et chiffrement
+
+Mission Patch Panel est publié en source ouverte, librement accessible au public. L'outil s'exécute **entièrement dans le navigateur**, n'envoie aucune donnée, **ne contient aucune cryptographie** et n'utilise aucun chiffrement : il dessine des images vectorielles et les exporte. À la connaissance de l'auteur, il relève donc des exemptions prévues pour les logiciels accessibles au public, en Europe comme aux États-Unis ([détails dans NOTICE](NOTICE)). Aucune classification officielle n'a été demandée.
+
+Le champ « Mention de contrôle des exportations » de l'outil est un simple **texte libre**, ajouté aux métadonnées des fichiers exportés : chaque utilisateur le renseigne sous sa responsabilité et reste seul responsable du respect des lois de son pays, des règles internes de son organisation, des sanctions et des embargos pour les logos qu'il diffuse. Cette mention est informative et ne constitue pas un avis juridique.
+
+## 📜 Licence
+
+- L'outil : **GNU GPL v3** ([LICENSE](LICENSE)), avec des [conditions additionnelles](NOTICE) : un fork conserve la mention de l'auteur, affiche « Basé sur Mission Patch Panel, créé par d3fqon » avec le lien du projet, se signale comme version modifiée et prend un autre nom.
+- **Vos logos et images** créés avec l'outil vous appartiennent : la GPL ne s'applique pas à vos créations, y compris professionnelles.
+- Polices : Michroma et Aldrich, SIL OFL 1.1. Icônes : Phosphor Icons (MIT) et Material Symbols (Apache-2.0). Chacune garde sa propre licence.
+
+© 2026 d3fqon, créateur de Mission Patch Panel.

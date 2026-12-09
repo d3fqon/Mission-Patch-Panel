@@ -1,0 +1,77 @@
+Mission Patch Panel — générateur de logos « mission badge » / « mission badge » logo generator
+Copyright (C) 2026 d3fqon, créateur de Mission Patch Panel, et les contributeurs
+Copyright (C) 2026 d3fqon, creator of Mission Patch Panel, and the contributors
+Projet d'origine / Original project : https://github.com/d3fqon/mission-patch-panel
+
+L'outil (index.html) est distribué sous la licence GNU GPL, version 3 (fichier LICENSE), avec les conditions
+additionnelles ci-dessous (article 7 de la GPL).
+The tool (index.html) is licensed under the GNU GPL, version 3 (LICENSE file), with the additional terms below
+(GPL section 7).
+
+LOGOS ET IMAGES PRODUITS / LOGOS AND IMAGES PRODUCED
+Les logos, écussons et images que vous créez avec l'outil vous appartiennent : la GPL ne s'applique pas à ces
+créations, que vous pouvez utiliser, modifier et diffuser librement, y compris à titre professionnel.
+The logos, badges and images you create with the tool belong to you: the GPL does not apply to those creations,
+which you may use, modify and distribute freely, including commercially.
+
+CONDITIONS ADDITIONNELLES (GPL-3.0, article 7) / ADDITIONAL TERMS (GPL-3.0, section 7)
+
+ b) Mention de l'auteur et de l'origine / Author and origin attribution.
+    1. Toute copie ou version modifiée de l'outil doit conserver les mentions de copyright qui nomment l'auteur
+       (ce fichier NOTICE, le pied de page de l'outil).
+    2. Toute version modifiée diffusée publiquement (fork) doit afficher, dans sa présentation (README ou
+       équivalent), la mention : « Basé sur Mission Patch Panel, créé par d3fqon :
+       https://github.com/d3fqon/mission-patch-panel ».
+    1. Any copy or modified version of the tool must keep the copyright notices naming the author (this NOTICE
+       file, the tool's footer).
+    2. Any publicly distributed modified version (fork) must display, in its presentation (README or
+       equivalent), the notice: « Based on Mission Patch Panel, created by d3fqon:
+       https://github.com/d3fqon/mission-patch-panel ».
+
+ c) Versions modifiées / Modified versions. Une version modifiée doit être signalée comme telle et ne pas
+    se présenter comme la version d'origine.
+    A modified version must be marked as such and must not be presented as the original version.
+
+ e) Nom / Name. La licence ne donne aucun droit d'utiliser le nom « Mission Patch Panel » pour désigner une
+    version modifiée ; un fork public prend un autre nom (en citant le projet comme origine, point b).
+    This licence grants no right to use the « Mission Patch Panel » name for a modified version; a public fork
+    takes another name (while crediting the project as its origin, term b).
+
+LOGICIELS ET RESSOURCES TIERS / THIRD-PARTY SOFTWARE AND RESOURCES
+L'outil intègre, chacun sous sa propre licence, qui reste celle de ses auteurs / The tool embeds the following,
+each under its own licence, which remains that of its authors:
+ - Polices / Fonts : Michroma et Aldrich, SIL Open Font License 1.1.
+ - Icônes / Icons : Phosphor Icons (MIT) ; Material Symbols (Apache-2.0).
+Les conditions additionnelles ci-dessus ne s'appliquent qu'à Mission Patch Panel.
+The additional terms above apply to Mission Patch Panel only.
+
+CONTRÔLE DES EXPORTATIONS / EXPORT CONTROL
+Mission Patch Panel est une page web autonome publiée en source ouverte et librement accessible au public. Elle
+s'exécute entièrement dans le navigateur, n'envoie aucune donnée, ne contient aucune implémentation de
+cryptographie et n'utilise aucun chiffrement : elle ne fait que dessiner des images vectorielles et les exporter
+(SVG, PNG, PDF, ZIP). À la connaissance de l'auteur, elle ne relève donc d'aucun contrôle spécifique à l'exportation
+de logiciels de chiffrement et, étant publiquement accessible, relève des exemptions prévues pour les logiciels
+accessibles au public (« Note générale sur le logiciel » de l'annexe I du règlement (UE) 2021/821 ; États-Unis :
+articles 734.3(b)(3) et 734.7 des Export Administration Regulations (EAR)). Aucune classification officielle n'a
+été demandée. L'outil ne contient aucune donnée technique : le champ « mention de contrôle des exportations »
+qu'il propose est un simple texte libre, ajouté aux métadonnées des fichiers exportés, que chaque utilisateur
+renseigne sous sa responsabilité. Chaque utilisateur reste seul responsable du respect des lois de son pays, des
+règles internes de son organisation, ainsi que des sanctions et embargos en vigueur, pour les logos qu'il
+produit et diffuse. Cette mention est informative et ne constitue pas un avis juridique.
+Mission Patch Panel is a standalone web page published as open source and freely available to the public. It runs
+entirely in the browser, sends no data, contains no cryptographic implementation and uses no encryption: it only
+draws vector images and exports them (SVG, PNG, PDF, ZIP). To the author's knowledge, it therefore falls under no
+export control specific to encryption software and, being publicly available, falls under the exemptions for
+publicly available software (the "General Software Note" of Annex I to Regulation (EU) 2021/821; in the United
+States, sections 734.3(b)(3) and 734.7 of the Export Administration Regulations (EAR)). No official classification
+has been requested. The tool contains no technical data: the "export control notice" field it offers is a plain
+free-text field, added to the exported files' metadata, which each user fills in under their own responsibility.
+Each user alone is responsible for complying with the laws of their country, with their organisation's internal
+rules, and with applicable sanctions and embargoes, for the logos they produce and distribute. This notice is
+informational and is not legal advice.
+
+AUCUNE GARANTIE / NO WARRANTY
+L'outil est fourni « en l'état », sans garantie d'aucune sorte ; toutes les fonctionnalités n'ont pas été validées
+à la main et des comportements imprévus restent possibles. Voir les articles 15 à 17 de la GPL.
+The tool is provided "as is", without warranty of any kind; not all features have been validated by hand and
+unexpected behaviour may remain. See sections 15 to 17 of the GPL.
