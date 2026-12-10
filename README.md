@@ -18,11 +18,11 @@
 
 - Editable **texts** (acronym and name), with fine size and position tweaks to re-centre by hand.
 - **Shapes**: round, shield, pentagon, hexagon, octagon. In non-round shapes the inner window follows the shape.
-- **Background of the central area**: starry, dawn, daytime, ocean, mountains, night city, desert, network, gradient, or **your own background** (SVG recommended, or PNG / JPG / WebP).
+- **Background of the central area**: starry, dawn, daytime, ocean, mountains, night city, desert, network, gradient (colours and direction of your choice), or **your own background** (SVG recommended, or PNG / JPG / WebP).
 - **Three detailed scenes** (dish and satellite, zoomed Earth with racks, full globe), or up to three icons among nearly 400, for every trade: space, IT, industry, but also retail, finance, health, education, food, transport, nature, sport, office ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) or your own images. Each icon can follow the common colour or have its own, even a two-colour gradient.
 - Frames around the sky (gear, round, star, hexagon, none), optional yellow outline, preset palettes or custom colours, shadows, textures, golden stars.
 - Interface in **French, English, Spanish, German, Italian and Brazilian Portuguese**, picked from the browser's language (switchable at any time).
-- **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything.
+- **Exports**: SVG (named layers, editable in Inkscape or Illustrator), 10 cm PNG at 600 dpi, 1200 px PNG, 10 cm PDF, ZIP of everything. Each file states it was generated with Mission Patch Panel and carries an **invisible watermark** (hidden layer in the SVG, pixels in the PNG), found again by the **Check an image** button.
 - Sharing by code or configuration file, personal presets, undo / redo.
 
 > 🛰️ **Inspiration:** the idea was to borrow a little of the visual codes of NASA and CNES mission patches (round insignia, starry sky, metallic lettering). Independent project, not affiliated with these organisations, and their official logos are neither used nor reproduced.

@@ -18,11 +18,11 @@
 
 - **Textes** modifiables (sigle et nom), avec réglage fin de la taille et de la position pour recentrer à la main.
 - **Formes** : rond, bouclier, pentagone, hexagone, octogone. Dans les formes non rondes, la fenêtre intérieure épouse la forme.
-- **Fond de la zone centrale** au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé) ou **votre propre fond** (SVG recommandé, ou PNG / JPG / WebP).
+- **Fond de la zone centrale** au choix (étoilé, aube, jour, océan, montagnes, ville de nuit, désert, réseau, dégradé aux couleurs et au sens de votre choix) ou **votre propre fond** (SVG recommandé, ou PNG / JPG / WebP).
 - **Trois scènes détaillées** (antenne et satellite, terre zoomée avec baies, globe complet), ou jusqu'à trois icônes parmi près de 400, pour tous les métiers : spatial, informatique, industrie, mais aussi commerce, finance, santé, éducation, restauration, transport, nature, sport, bureau ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou vos propres images. Chaque icône suit la couleur commune ou prend la sienne, jusqu'à un dégradé de deux couleurs.
 - Cadres autour du ciel (engrenage, rond, étoile, hexagone, aucun), contour jaune optionnel, palettes prédéfinies ou couleurs personnalisées, ombres, textures, étoiles dorées.
 - Interface en **français, anglais, espagnol, allemand, italien et portugais du Brésil**, choisie selon la langue du navigateur (traductions automatiques, à relire).
-- **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble.
+- **Exports** : SVG (calques nommés, éditable sous Inkscape ou Illustrator), PNG 10 cm à 600 dpi, PNG 1200 px, PDF 10 cm, ZIP de l'ensemble. Chaque fichier indique qu'il a été généré avec Mission Patch Panel et porte un **filigrane invisible** (calque masqué dans le SVG, pixels dans le PNG), que le bouton **Vérifier une image** retrouve.
 - Partage par code ou fichier de configuration, préréglages personnels, annuler / rétablir.
 
 > 🛰️ **Inspiration :** l'idée était de reprendre un peu les codes visuels des écussons de mission de la NASA et du CNES (insigne rond, ciel étoilé, lettrage métallique). Projet indépendant, sans lien ni affiliation avec ces organismes, dont les logos officiels ne sont ni utilisés ni reproduits.
