@@ -21,7 +21,7 @@
 - **Textos** editáveis (sigla e nome), com ajuste fino de tamanho e posição para recentralizar à mão.
 - **Formas**: redonda, escudo, pentágono, hexágono, octógono. Nas formas não redondas, a janela interna acompanha a forma.
 - **Fundo da área central**: estrelado, amanhecer, dia, oceano, montanhas, cidade à noite, deserto, rede, degradê, ou **o seu próprio fundo** (SVG recomendado, ou PNG / JPG / WebP).
-- **Três cenas detalhadas** (antena e satélite, Terra ampliada com racks, globo inteiro), ou até três ícones entre quase 400, para todos os ofícios: espaço, TI, indústria, mas também comércio, finanças, saúde, educação, alimentação, transporte, natureza, esporte, escritório ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou suas próprias imagens.
+- **Três cenas detalhadas** (antena e satélite, Terra ampliada com racks, globo inteiro), ou até três ícones entre quase 400, para todos os ofícios: espaço, TI, indústria, mas também comércio, finanças, saúde, educação, alimentação, transporte, natureza, esporte, escritório ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) ou suas próprias imagens. Cada ícone segue a cor comum ou tem a sua, até um degradê de duas cores.
 - Molduras em volta do céu (engrenagem, redonda, estrela, hexágono, nenhuma), contorno amarelo opcional, paletas predefinidas ou cores personalizadas, sombras, texturas, estrelas douradas.
 - Interface em **francês, inglês, espanhol, alemão, italiano e português (Brasil)**, escolhida conforme o idioma do navegador (pode ser trocada a qualquer momento).
 - **Exportações**: SVG (camadas nomeadas, editável no Inkscape ou no Illustrator), PNG de 10 cm a 600 dpi, PNG de 1200 px, PDF de 10 cm, ZIP com tudo.
