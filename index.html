@@ -135,6 +135,13 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:2px 0}
   .plate{max-width:min(100%,42vh);margin-inline:auto;padding:8px}
   .hint{display:none}
 }
+/* Grands écrans : la page s'élargit, l'aperçu grandit sans dépasser la hauteur de l'écran, les réglages passent sur deux colonnes. */
+@media(min-width:1700px){
+  .app{max-width:min(2400px,96vw);grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+  .plate{max-width:min(100%,calc(100vh - 150px));margin-inline:auto}
+  .panel{display:block;columns:2 420px;column-gap:32px}
+  .panel>*{break-inside:avoid}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head><body>
