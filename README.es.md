@@ -10,6 +10,16 @@
 
 <p align="center"><a href="https://d3fqon.github.io/Mission-Patch-Panel/"><b>▶️ Abrir la herramienta en línea</b></a></p>
 
+<p align="center">
+  <a href="https://d3fqon.github.io/Mission-Patch-Panel/"><img src="https://img.shields.io/badge/%E2%96%B6-GitHub_Pages-1b4fa0?logo=github" alt="GitHub Pages"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/d3fqon/Mission-Patch-Panel?color=blue" alt="GPL-3.0"></a>
+  <img src="https://img.shields.io/badge/un_solo_archivo_HTML-%E2%9C%93-informational" alt="un_solo_archivo_HTML">
+  <img src="https://img.shields.io/badge/sin_servidor-%E2%9C%93-success" alt="sin_servidor">
+  <img src="https://img.shields.io/badge/idiomas-6-success" alt="6 idiomas">
+  <img src="https://img.shields.io/badge/iconos-~400-c9a227" alt="~400 iconos">
+  <a href="https://github.com/d3fqon/Mission-Patch-Panel/stargazers"><img src="https://img.shields.io/github/stars/d3fqon/Mission-Patch-Panel?style=social" alt="stars"></a>
+</p>
+
 <p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a> · <a href="README.it.md">🇮🇹 Italiano</a> · <a href="README.pt-BR.md">🇧🇷 Português</a></sub></p>
 
 <p align="center"><img src="docs/demo.gif" width="360" alt="Demostración animada"></p>
