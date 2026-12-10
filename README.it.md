@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/senza_server-%E2%9C%93-success" alt="senza_server">
   <img src="https://img.shields.io/badge/lingue-6-success" alt="6 lingue">
   <img src="https://img.shields.io/badge/icone-~400-c9a227" alt="~400 icone">
-  <a href="https://github.com/d3fqon/Mission-Patch-Panel/stargazers"><img src="https://img.shields.io/github/stars/d3fqon/Mission-Patch-Panel?style=social" alt="stars"></a>
+  <a href="https://github.com/d3fqon/Mission-Patch-Panel"><img src="https://img.shields.io/github/stars/d3fqon/Mission-Patch-Panel?style=social" alt="stars"></a>
 </p>
 
 <p align="center"><sub><a href="README.md">🇬🇧 English</a> · <a href="README.fr.md">🇫🇷 Français</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.de.md">🇩🇪 Deutsch</a> · <a href="README.it.md">🇮🇹 Italiano</a> · <a href="README.pt-BR.md">🇧🇷 Português</a></sub></p>
