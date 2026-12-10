@@ -20,11 +20,11 @@
 
 - **Textos** editables (sigla y nombre), con ajuste fino del tamaño y la posición para recentrar a mano.
 - **Formas**: redonda, escudo, pentágono, hexágono, octógono. En las formas no redondas, la ventana interior sigue la forma.
-- **Fondo de la zona central**: estrellado, amanecer, día, océano, montañas, ciudad de noche, desierto, red, degradado, o **su propio fondo** (SVG recomendado, o PNG / JPG / WebP).
+- **Fondo de la zona central**: estrellado, amanecer, día, océano, montañas, ciudad de noche, desierto, red, degradado (colores y dirección a su gusto), o **su propio fondo** (SVG recomendado, o PNG / JPG / WebP).
 - **Tres escenas detalladas** (antena y satélite, Tierra ampliada con racks, globo completo), o hasta tres iconos entre casi 400, para todos los oficios: espacio, informática, industria, pero también comercio, finanzas, salud, educación, restauración, transporte, naturaleza, deporte, oficina ([Phosphor](https://phosphoricons.com), [Material Symbols](https://fonts.google.com/icons)) o sus propias imágenes. Cada icono sigue el color común o tiene el suyo, incluso un degradado de dos colores.
 - Marcos alrededor del cielo (engranaje, redondo, estrella, hexágono, ninguno), contorno amarillo opcional, paletas predefinidas o colores personalizados, sombras, texturas, estrellas doradas.
 - Interfaz en **francés, inglés, español, alemán, italiano y portugués (Brasil)**, elegida según el idioma del navegador (se puede cambiar en cualquier momento).
-- **Exportaciones**: SVG (capas con nombre, editable en Inkscape o Illustrator), PNG de 10 cm a 600 ppp, PNG de 1200 px, PDF de 10 cm, ZIP con todo.
+- **Exportaciones**: SVG (capas con nombre, editable en Inkscape o Illustrator), PNG de 10 cm a 600 ppp, PNG de 1200 px, PDF de 10 cm, ZIP con todo. Cada archivo indica que se generó con Mission Patch Panel y lleva una **marca de agua invisible** (capa oculta en el SVG, píxeles en el PNG), que el botón **Verificar una imagen** encuentra.
 - Compartir por código o archivo de configuración, ajustes personales, deshacer / rehacer.
 
 > 🛰️ **Inspiración:** la idea era retomar un poco los códigos visuales de los emblemas de misión de la NASA y del CNES (insignia redonda, cielo estrellado, letras metálicas). Proyecto independiente, sin vínculo ni afiliación con estos organismos; sus logotipos oficiales no se usan ni se reproducen.
