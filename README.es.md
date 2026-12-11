@@ -125,6 +125,6 @@ El campo « Mención de control de exportaciones » de la herramienta es un simp
 
 - La herramienta: **GNU GPL v3** ([LICENSE](LICENSE)), con [condiciones adicionales](NOTICE): un fork conserva la mención del autor, muestra « Basado en Mission Patch Panel, creado por d3fqon » con el enlace del proyecto, se indica como versión modificada y adopta otro nombre.
 - **Sus logotipos e imágenes** creados con la herramienta le pertenecen: la GPL no se aplica a sus creaciones, incluidas las profesionales.
-- Tipografías: Michroma y Aldrich, SIL OFL 1.1. Iconos: Phosphor Icons (MIT) y Material Symbols (Apache-2.0). Cada una conserva su propia licencia.
+- Tipografías: Michroma y Aldrich, SIL OFL 1.1. Iconos: Phosphor Icons (MIT) y Material Symbols (Apache-2.0). Cada una conserva su propia licencia (textos completos: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
 
 © 2026 d3fqon, creador de Mission Patch Panel.
