@@ -125,6 +125,6 @@ Das Feld « Exportkontrollvermerk » des Tools ist ein einfaches **Freitextfeld*
 
 - Das Tool: **GNU GPL v3** ([LICENSE](LICENSE)), mit [zusätzlichen Bedingungen](NOTICE): Ein Fork behält den Vermerk des Autors, zeigt « Basierend auf Mission Patch Panel, erstellt von d3fqon » mit dem Link zum Projekt an, kennzeichnet sich als geänderte Version und trägt einen anderen Namen.
 - **Ihre Logos und Bilder**, die mit dem Tool erstellt wurden, gehören Ihnen: Die GPL gilt nicht für Ihre Werke, auch nicht für berufliche.
-- Schriften: Michroma und Aldrich, SIL OFL 1.1. Symbole: Phosphor Icons (MIT) und Material Symbols (Apache-2.0). Jede behält ihre eigene Lizenz.
+- Schriften: Michroma und Aldrich, SIL OFL 1.1. Symbole: Phosphor Icons (MIT) und Material Symbols (Apache-2.0). Jede behält ihre eigene Lizenz (vollständige Texte: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
 
 © 2026 d3fqon, Schöpfer von Mission Patch Panel.

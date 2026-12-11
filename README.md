@@ -127,6 +127,6 @@ The tool's « Export control notice » field is a plain **free-text field**, add
 
 - The tool: **GNU GPL v3** ([LICENSE](LICENSE)), with [additional terms](NOTICE): a fork keeps the author's notice, shows « Based on Mission Patch Panel, created by d3fqon » with the project link, marks itself as a modified version and takes another name.
 - **Your logos and images** created with the tool belong to you: the GPL does not apply to your creations, including professional ones.
-- Fonts: Michroma and Aldrich, SIL OFL 1.1. Icons: Phosphor Icons (MIT) and Material Symbols (Apache-2.0). Each keeps its own licence.
+- Fonts: Michroma and Aldrich, SIL OFL 1.1. Icons: Phosphor Icons (MIT) and Material Symbols (Apache-2.0). Each keeps its own licence (full texts: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
 
 © 2026 d3fqon, creator of Mission Patch Panel.

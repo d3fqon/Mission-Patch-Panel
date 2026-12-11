@@ -125,6 +125,6 @@ Il campo « Dicitura di controllo delle esportazioni » dello strumento è un se
 
 - Lo strumento: **GNU GPL v3** ([LICENSE](LICENSE)), con [condizioni aggiuntive](NOTICE): un fork conserva la menzione dell'autore, mostra « Basato su Mission Patch Panel, creato da d3fqon » con il link del progetto, si dichiara versione modificata e prende un altro nome.
 - **I vostri loghi e le vostre immagini** creati con lo strumento vi appartengono: la GPL non si applica alle vostre creazioni, anche professionali.
-- Caratteri: Michroma e Aldrich, SIL OFL 1.1. Icone: Phosphor Icons (MIT) e Material Symbols (Apache-2.0). Ognuno conserva la propria licenza.
+- Caratteri: Michroma e Aldrich, SIL OFL 1.1. Icone: Phosphor Icons (MIT) e Material Symbols (Apache-2.0). Ognuno conserva la propria licenza (testi completi: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
 
 © 2026 d3fqon, creatore di Mission Patch Panel.
